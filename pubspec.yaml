@@ -1,0 +1,20 @@
+name: smart_share_card
+description: >-
+  Zero-dependency Flutter package for rendering viral branded PNG share cards
+  (Quiz Score, Job Alert, Expense Summary, Streak Milestone) optimized for
+  WhatsApp, Telegram & Instagram Status with EN/Bangla captions.
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_share_card
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
