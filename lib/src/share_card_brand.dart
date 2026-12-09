@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'share_card_tokens.dart';
+
 /// Visual branding attached to every exported share card.
 @immutable
 class ShareCardBrand {
@@ -8,12 +10,8 @@ class ShareCardBrand {
     this.tagline,
     this.footerCta = 'Available on Google Play',
     this.playStoreUrl,
-    this.gradientColors = const <Color>[
-      Color(0xFF0F172A),
-      Color(0xFF1E293B),
-      Color(0xFF1D4ED8),
-    ],
-    this.accentColor = const Color(0xFF38BDF8),
+    this.gradientColors = ShareCardTokens.defaultGradient,
+    this.accentColor = ShareCardTokens.brandSky400,
     this.icon = Icons.auto_awesome_rounded,
   });
 

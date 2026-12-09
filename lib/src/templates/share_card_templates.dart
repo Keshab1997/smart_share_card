@@ -200,8 +200,10 @@ class ScoreShareCard extends StatelessWidget {
                   ),
                   child: Text(
                     accuracyText!,
-                    style: const TextStyle(
-                      color: Color(0xFF0F172A),
+                    style: TextStyle(
+                      // Card text sits on the themed surface; the accent chip
+                      // supplies the only brand colour on this line.
+                      color: Theme.of(context).colorScheme.surface,
                       fontSize: 12,
                       fontWeight: FontWeight.w800,
                     ),
